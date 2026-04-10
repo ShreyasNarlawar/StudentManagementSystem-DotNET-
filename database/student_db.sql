@@ -1,0 +1,10 @@
+CREATE DATABASE StudentDB;
+GO
+USE StudentDB;
+
+CREATE TABLE Students (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    Name NVARCHAR(100),
+    Email NVARCHAR(100),
+    Course NVARCHAR(100)
+);
